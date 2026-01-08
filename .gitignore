@@ -1,0 +1,19 @@
+# --- Safety Barriers ---
+# Rule 3: Secrets
+.env
+
+# Rule 9: Data Isolation
+*.csv
+*.xlsx
+data/
+data_v2/
+processed/
+results/
+
+# Rule 1: Environment Isolation
+venv/
+__pycache__/
+*.pyc
+.DS_Store
+.idea/
+.vscode/
